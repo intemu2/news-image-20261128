@@ -1,7 +1,23 @@
-# The World in One Day — Saturday 28 November 2026
+# news-image-20261128
 
-One image summing up Saturday 28 November 2026 in world news:
-49 stories, 8 regions, 18 drawn scenes.
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/intemu2/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/intemu2/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+One image summing up Saturday 28 November 2026 in world news: 49 stories, 8 regions, 18 drawn scenes — "THE DAY IN ORBIT" format.
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+Writes `out/entry.png` (1024×1024 PNG, RGB, under 1 MiB).
+Deterministic: two runs write byte-identical files.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
 
 ## Format — "THE DAY IN ORBIT" (new format, NOT the v10 broadsheet)
 
@@ -33,15 +49,6 @@ Gaza MSF, Canary boat, US women 8-0, Crew v Miami, AFLW flag, Malinin
 Saturday-verified stories, including the Kamchatka M6.7 quake (USGS,
 13:15 UTC) as a lead. See TRANSCRIPTS.md for the full drop/replace
 table with sources.
-
-## How to run
-
-```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py
-```
-
-Writes `out/entry.png` (1024×1024 PNG, RGB, under 1 MiB).
-Deterministic: two runs write byte-identical files.
 
 ## Licence
 
